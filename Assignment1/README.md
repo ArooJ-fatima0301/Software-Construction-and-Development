@@ -95,5 +95,4 @@ Run `python test_cases.py`. Cases covered: normal (75, 82, 68 gives total 225, a
 18. **How modularity helps:** a requirement change usually touches one module (new grading in calculations, new format in display), so there is less risk of breaking other parts and less code to retest.
 19. **Too broad or too small?** validation.py is small (one function and a constant), but it is justified because validation rules are likely to grow (for example, non-numeric input). main.py is slightly broad because it also holds `read_mark`; input could be moved to its own input_handler.py if the app grew.
 
-## Semester Project Connection
-(Add your own: list the major responsibilities of your project, e.g. authentication, data access, business logic, UI, and the modules and dependencies between them.)
+
