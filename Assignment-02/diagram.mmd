@@ -1,0 +1,48 @@
+classDiagram
+    class Product {
+        <<abstract>>
+        +name
+        +price
+        +calculate_cost()*
+        +describe()*
+    }
+    class PhysicalProduct {
+        +weight_kg
+        +shipping_fee()
+        +calculate_cost()
+    }
+    class DigitalProduct {
+        +file_size_mb
+        +calculate_cost()
+    }
+    class PaymentMethod {
+        <<abstract>>
+        +pay(amount)*
+    }
+    class CardPayment {
+        +card_holder
+        +card_number
+        +pay(amount)
+    }
+    class CashPayment {
+        +cash_given
+        +pay(amount)
+    }
+    class Order {
+        +customer_name
+        +products
+        +add_product()
+        +calculate_total()
+    }
+    class Checkout {
+        +order
+        +payment_method
+        +process()
+    }
+    Product <|-- PhysicalProduct
+    Product <|-- DigitalProduct
+    PaymentMethod <|-- CardPayment
+    PaymentMethod <|-- CashPayment
+    Order o-- "1..*" Product : contains
+    Checkout *-- Order : has
+    Checkout o-- PaymentMethod : uses

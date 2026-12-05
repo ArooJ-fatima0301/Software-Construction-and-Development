@@ -1,0 +1,31 @@
+==================================================
+Order for Arooj
+  1. Mechanical Keyboard (physical, 1.2 kg) price 4500 + shipping 120 = 4620.00
+  2. Clean Code E-Book (digital, 8 MB) price 1000 + 5% tax = 1050.00
+  3. React Online Course (digital, 0 MB) price 3000 + 5% tax = 3150.00
+  Order total: 8820.00
+--------------------------------------------------
+Card payment by Arooj (**** 3456)
+  Amount: 8820.00  Card fee (2%): 176.40
+  Charged: 8996.40
+Checkout complete. Total paid: 8996.40
+==================================================
+
+==================================================
+Order for Ali
+  1. Python Book (physical, 0.5 kg) price 1800 + shipping 50 = 1850.00
+  2. Clean Code E-Book (digital, 8 MB) price 1000 + 5% tax = 1050.00
+  Order total: 2900.00
+--------------------------------------------------
+Cash payment
+  Amount: 2900.00  Cash given: 3500.00
+  Change returned: 600.00
+Checkout complete. Total paid: 2900.00
+==================================================
+
+==================================================
+Order for Sara
+  1. Mechanical Keyboard (physical, 1.2 kg) price 4500 + shipping 120 = 4620.00
+  Order total: 4620.00
+--------------------------------------------------
+Payment failed: Not enough cash: need 4620.00, got 1000.00
